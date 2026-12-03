@@ -3,6 +3,10 @@
 
 A Deep Learning project that uses a **Generative Adversarial Network (GAN)** to generate new images from random noise. The project implements a generator and discriminator using TensorFlow and Keras, which compete during training to produce increasingly realistic images.
 
+## Project Background
+
+This project was developed as part of the Generative AI course at National Dong Hwa University (NDHU), Taiwan, during the Student Exchange Program. It was completed with the guidance and support of the course's Lead Professor.
+
 ## Project Overview
 
 The Cat Images Generator is an experimental deep learning project focused on image generation using GAN architecture.
